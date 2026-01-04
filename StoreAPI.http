@@ -1,0 +1,6 @@
+@StoreAPI_HostAddress = http://localhost:5012/api
+
+GET {{StoreAPI_HostAddress}}/ConnectDB/test_db
+Accept: application/json
+
+###
